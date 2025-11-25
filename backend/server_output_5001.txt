@@ -1,0 +1,12 @@
+Starting server.js...
+Attempting to connect to MongoDB at: mongodb://localhost:27017/urban-company-clone
+Server running on port 5001
+MongoDB Connected
+GET /api/services
+GET /api/services
+POST /api/auth/register
+GET /api/services
+GET /api/services
+POST /api/auth/login
+GET /api/services
+GET /api/services
